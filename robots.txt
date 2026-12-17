@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://easygiftideas.github.io/sitemap.xml
